@@ -3,15 +3,17 @@
 <!-- Header Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f3460,100:00b4d8&height=180&section=header&text=Vedant%20Jadhav&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Embedded%20Systems%20%7C%20Edge%20AI%20%7C%20Industrial%20IoT%20%7C%20Hardware%20Security&descAlignY=60&descSize=16" width="100%" alt="Vedant Jadhav Banner"/>
 
-<!-- Social & Contact Badges -->
+<!-- Self-hosted Contact Badges (100% reliable) -->
 <p>
   <a href="https://www.linkedin.com/in/vedantjadhavembedded">
-    <img src="https://img.shields.io/badge/LinkedIn-vedantjadhavembedded-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="./assets/linkedin.svg" height="32" alt="LinkedIn: vedantjadhavembedded"/>
   </a>
+  &nbsp;
   <a href="mailto:vedantjadhav304@gmail.com">
-    <img src="https://img.shields.io/badge/Email-vedantjadhav304%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="./assets/email.svg" height="32" alt="Email: vedantjadhav304@gmail.com"/>
   </a>
-  <img src="https://img.shields.io/badge/Location-Pune%2C%20India-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Pune, India"/>
+  &nbsp;
+  <img src="./assets/location.svg" height="32" alt="Pune, India"/>
 </p>
 
 <!-- Animated Typing Summary -->
@@ -75,51 +77,28 @@ I'm an **Embedded Systems & Edge AI Engineer** specializing in the full hardware
 
 ### Tech Stack
 
-**Firmware, RTOS & Edge AI**
-<p>
-  <img src="https://img.shields.io/badge/Embedded_C-A8B9CC?style=flat-square&logo=c&logoColor=000000" alt="C"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/FreeRTOS-2F855A?style=flat-square" alt="FreeRTOS"/>
-  <img src="https://img.shields.io/badge/Zephyr_OS-7929D2?style=flat-square&logo=zephyr&logoColor=white" alt="Zephyr OS"/>
-  <img src="https://img.shields.io/badge/Embedded_Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Yocto-0073B7?style=flat-square&logo=yoctoproject&logoColor=white" alt="Yocto"/>
-  <img src="https://img.shields.io/badge/Buildroot-1F2937?style=flat-square" alt="Buildroot"/>
-  <img src="https://img.shields.io/badge/LVGL-00A8E8?style=flat-square" alt="LVGL"/>
-  <img src="https://img.shields.io/badge/DSP_%26_Computer_Vision-0F3460?style=flat-square" alt="DSP & CV"/>
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,linux,raspberrypi,arduino,docker,git,githubactions,vscode,cmake&perline=11" alt="Tech Stack Icons"/>
+</div>
 
-**Hardware, MCUs & Protocols**
-<p>
-  <img src="https://img.shields.io/badge/STM32_(N6_/_L053)-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32"/>
-  <img src="https://img.shields.io/badge/ARM_Cortex--M-0091BD?style=flat-square&logo=arm&logoColor=white" alt="ARM"/>
-  <img src="https://img.shields.io/badge/ESP32_(S3_/_C3_/_C6_/_P4)-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"/>
-  <img src="https://img.shields.io/badge/Raspberry_Pi_5-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi 5"/>
-  <img src="https://img.shields.io/badge/RP2040_%2F_AVR_%2F_NXP-334155?style=flat-square" alt="MCUs"/>
-  <img src="https://img.shields.io/badge/LoRa_%2F_FLRC-0077B6?style=flat-square" alt="LoRa"/>
-  <img src="https://img.shields.io/badge/BLE_Mesh_%2F_ESP--NOW-0082FC?style=flat-square&logo=bluetooth&logoColor=white" alt="BLE"/>
-  <img src="https://img.shields.io/badge/SPI_%2F_I2C_%2F_UART_%2F_RS--485_%2F_CAN-1E293B?style=flat-square" alt="Protocols"/>
-  <img src="https://img.shields.io/badge/MQTT_%2F_TCP%2FIP-660066?style=flat-square&logo=eclipse-mosquitto&logoColor=white" alt="MQTT"/>
-</p>
+<br/>
 
-**Tools & Bring-Up**
-<p>
-  <img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white" alt="KiCad"/>
-  <img src="https://img.shields.io/badge/ESP--IDF-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP-IDF"/>
-  <img src="https://img.shields.io/badge/STM32CubeIDE-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32CubeIDE"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/QEMU-FF6600?style=flat-square&logo=qemu&logoColor=white" alt="QEMU"/>
-  <img src="https://img.shields.io/badge/Git_%26_CI%2FCD-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/JTAG%2FSWD_%26_Logic_Analyzers-0F766E?style=flat-square" alt="Debugging"/>
-</p>
+| Domain | Technologies |
+| :--- | :--- |
+| **Firmware & RTOS** | Embedded C · C++ · Python · Bare-Metal · FreeRTOS · Zephyr OS · Embedded Linux · Buildroot · Yocto · LVGL · DSP Filtering |
+| **Hardware & MCUs** | STM32 (`N6`, `L053`) · ARM Cortex-M (`M0+`, `M4`, `M33`, `M55`) · ESP32 (`S3`, `C3`, `C6`, `P4`) · Raspberry Pi 5 · RP2040 · AVR (`ATmega328P`, `ATmega32`) · NXP MCXN236 · Vicharak Shrike FPGA |
+| **Protocols & Wireless** | SPI · I2C · UART · RS-485 · CAN · LIN · 4–20 mA · MIPI CSI-2 · LoRa / FLRC (`LR2021`) · BLE Mesh · ESP-NOW · MQTT · TCP/IP |
+| **Tools & Bring-Up** | KiCad · ESP-IDF · STM32CubeIDE · QEMU · Docker · Git & CI/CD · JTAG/SWD · Logic Analyzers · Oscilloscopes |
 
 ---
 
 ### GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vedantjadhav304&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00b4d8&icon_color=00b4d8" alt="Vedant's GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedantjadhav304&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00b4d8" alt="Top Languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vedantjadhav304&theme=tokyonight" width="100%" alt="Vedant's GitHub Profile Summary"/>
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vedantjadhav304&theme=tokyonight" height="175" alt="Repos per Language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vedantjadhav304&theme=tokyonight" height="175" alt="GitHub Stats"/>
 </div>
 
 <div align="center">
