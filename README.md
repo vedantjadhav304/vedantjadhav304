@@ -88,7 +88,16 @@ I'm an **Embedded Systems & Edge AI Engineer** specializing in the full hardware
 | **Firmware & RTOS** | Embedded C · C++ · Python · Bare-Metal · FreeRTOS · Zephyr OS · Embedded Linux · Buildroot · Yocto · LVGL · DSP Filtering |
 | **Hardware & MCUs** | STM32 (`N6`, `L053`) · ARM Cortex-M (`M0+`, `M4`, `M33`, `M55`) · ESP32 (`S3`, `C3`, `C6`, `P4`) · Raspberry Pi 5 · RP2040 · AVR (`ATmega328P`, `ATmega32`) · NXP MCXN236 · Vicharak Shrike FPGA |
 | **Protocols & Wireless** | SPI · I2C · UART · RS-485 · CAN · LIN · 4–20 mA · MIPI CSI-2 · LoRa / FLRC (`LR2021`) · BLE Mesh · ESP-NOW · MQTT · TCP/IP |
-| **Tools & Bring-Up** | KiCad · ESP-IDF · STM32CubeIDE · QEMU · Docker · Git & CI/CD · JTAG/SWD · Logic Analyzers · Oscilloscopes |
+| **Tools & Bring-Up** | KiCad · ESP-IDF · STM32CubeIDE · QEMU · Docker · Git & CI/CD · JTAG/SWD · GDB · Logic Analyzers · Oscilloscopes |
+
+#### Core Embedded Fundamentals
+
+| Area | Topics |
+| :--- | :--- |
+| **Programming & Internals** | Programming · Pointers & Memory Management · Data Structures · Compiler, Linker & Memory Layout |
+| **Architecture & Concurrency** | ARM Architecture · Interrupts & Exceptions · RTOS (FreeRTOS, Zephyr) |
+| **Hardware & Interfaces** | Microcontrollers & Peripherals · UART, SPI, I2C & CAN |
+| **Low-Level Debugging** | Debugging (GDB, JTAG/SWD, HardFaults) |
 
 ---
 
